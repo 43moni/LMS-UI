@@ -1,0 +1,103 @@
+:root{
+  --primary:#2563eb;          /* Blue */
+  --secondary:#7c3aed;        /* Purple */
+  --accent:#0ea5e9;           /* Sky Blue */
+  --background:#0f172a;       /* Dark Navy */
+  --card:#1e293b;             /* Dark Slate */
+  --card-light:#273549;       /* Soft Slate */
+  --text:#e2e8f0;             /* Light Gray */
+  --muted:#94a3b8;
+  --border:#334155;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  color:var(--text);
+  font-size:17px;
+  line-height:1.7;
+}
+
+/* Headings */
+h1,h2,h3,h4{
+  font-weight:600;
+  letter-spacing:0.5px;
+}
+
+/* Card Design */
+.card{
+  background:linear-gradient(145deg,#1e293b,#273549);
+  padding:25px;
+  border-radius:14px;
+  border:1px solid var(--border);
+  box-shadow:0 8px 25px rgba(0,0,0,0.4);
+  transition:0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 12px 30px rgba(0,0,0,0.6);
+}
+
+/* Buttons */
+.btn{
+  background:linear-gradient(90deg,var(--primary),var(--secondary));
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  opacity:0.85;
+}
+
+/* Inputs */
+input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:8px;
+  border:1px solid var(--border);
+  background:var(--card-light);
+  color:var(--text);
+  font-size:15px;
+}
+
+input:focus{
+  outline:none;
+  border-color:var(--accent);
+  box-shadow:0 0 8px rgba(14,165,233,0.4);
+}
+
+/* Status Badges */
+.status{
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:500;
+}
+
+.pending{
+  background:#facc15;
+  color:#000;
+}
+
+.submitted{
+  background:#22c55e;
+  color:#000;
+}
+
+.overdue{
+  background:#ef4444;
+  color:white;
+}

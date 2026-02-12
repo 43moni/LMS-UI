@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Assignments</title>
+<link rel="stylesheet" href="main.css">
+<link rel="stylesheet" href="layout.css">
+<style>
+.status{
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:500;
+  display:inline-block;
+  margin-top:8px;
+}
+
+.pending{
+  background:#fef3c7;
+  color:#92400e;
+}
+
+.submitted{
+  background:#d1fae5;
+  color:#065f46;
+}
+
+.overdue{
+  background:#fee2e2;
+  color:#991b1b;
+}
+
+.assignment-box{
+  margin-bottom:25px;
+}
+
+.assignment-box h4{
+  margin-bottom:8px;
+}
+
+.upload-box{
+  margin-top:15px;
+  padding:15px;
+  border:1px dashed #cbd5e1;
+  border-radius:8px;
+  background:#f9fafb;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="sidebar">
+<h2>LMS Portal</h2>
+<a href="dashboard.html">Dashboard</a>
+<a href="courses.html">Courses</a>
+<a class="active">Assignments</a>
+<a href="profile.html">Profile</a>
+<button class="btn" onclick="logout()">Logout</button>
+</div>
+
+<div class="main">
+
+<div class="header">
+<h3>My Assignments</h3>
+</div>
+
+
+<div class="card assignment-box">
+<h4>Web Development - Assignment 1</h4>
+<p><strong>Instructor:</strong> Dr. Sharma</p>
+<p><strong>Due Date:</strong> 25 March 2026</p>
+<p><strong>Total Marks:</strong> 20</p>
+<span class="status pending">Pending</span>
+
+<div class="upload-box">
+<input type="file">
+<button class="btn">Submit Assignment</button>
+</div>
+</div>
+
+
+<div class="card assignment-box">
+<h4>Database Systems - Case Study</h4>
+<p><strong>Instructor:</strong> Prof.Vijay</p>
+<p><strong>Due Date:</strong> 10 March 2026</p>
+<p><strong>Total Marks:</strong> 25</p>
+<span class="status submitted">Submitted</span>
+<p><strong>Marks Obtained:</strong> 22/25</p>
+</div>
+
+
+<div class="card assignment-box">
+<h4>Operating Systems - Lab Record</h4>
+<p><strong>Instructor:</strong> Dr.Raghul</p>
+<p><strong>Due Date:</strong> 5 March 2026</p>
+<p><strong>Total Marks:</strong> 15</p>
+<span class="status overdue">Overdue</span>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
